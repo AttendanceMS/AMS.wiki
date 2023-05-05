@@ -1,1 +1,1 @@
-Welcome to the AMS wiki.
+Welcome to the AMS wiki!
